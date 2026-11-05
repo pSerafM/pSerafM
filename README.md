@@ -4,7 +4,7 @@
 │   > Pedro Antonio Serafim                | 
 |   > 20y                                  |
 |   > software engineering student         |
-|   > intern                               │
+|   > intern @ Musardos Soluções Digitais  │
 │                                          │
 └──────────────────────────────────────────┘
 </pre>
