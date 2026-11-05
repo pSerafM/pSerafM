@@ -16,7 +16,7 @@ Software engineering student interested in
 development, software architecture, linux, and open-source software.
 </pre>
 
-<p>~/about_me $ printenv | grep CONTACT
+<p>~/about_me $ env | grep -i social
 
 <pre>
 LINKEDIN : <a href="https://www.linkedin.com/in/pedro-serafim-32489b297">./linkedIn/</a>
