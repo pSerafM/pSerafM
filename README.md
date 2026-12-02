@@ -27,7 +27,6 @@ INSTAGRAM: <a href="https://www.instagram.com/pedroserafim._/">./instagram/
 
 <pre>
 ./software development/
-./linux ricing/
 ./pc gaming/
 ./music production/
 ./language learning/
